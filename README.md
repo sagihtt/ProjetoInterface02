@@ -2,7 +2,7 @@
 
 Projeto prático desenvolvido como entrega final da disciplina de **Projeto de Interface**, integrante da graduação em Análise e Desenvolvimento de Sistemas (ADS) no **Centro Universitário IESB Oeste**.
 
-A aplicação consiste em uma interface web completa e responsiva orientada a uma plataforma fictícia de software e tecnologia para jogos competitivos (Counter-Strike 2). O projeto encontra-se implantado e acessível na infraestrutura laboratorial do domínio [lab-1.engine.lat](https://lab-1.engine.lat/).
+A aplicação consiste em uma interface web completa e responsiva orientada a uma plataforma fictícia de software e tecnologia para jogos competitivos (Counter-Strike 2). O projeto encontra-se implantado e acessível na infraestrutura laboratorial do domínio [lab-1.hex.lat](https://lab-1.hex.lat/).
 
 ## Contexto e Objetivos Pedagógicos
 
@@ -56,6 +56,6 @@ O ambiente estará acessível localmente em `http://localhost:8000`.
 
 ## Referência Operacional
 
-* **Ambiente em Produção:** [https://lab-1.engine.lat/](https://lab-1.engine.lat/)
+* **Ambiente em Produção:** [https://lab-1.hex.lat/](https://lab-1.hex.lat/)
 * **Instituição:** Centro Universitário IESB Oeste
 * **Disciplina:** Projeto de Interface (ADS)
